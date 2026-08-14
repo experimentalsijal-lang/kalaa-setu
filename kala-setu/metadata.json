@@ -1,0 +1,6 @@
+{
+  "name": "Kala Setu",
+  "description": "Discover, experience, learn, and participate in Nepali cultural activities, traditional performances, workshops, festivals, and opportunities across Nepal.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
