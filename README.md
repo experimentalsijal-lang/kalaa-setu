@@ -6,8 +6,7 @@
 ---
 
 ## 🌐 Live Application
-- **Live Demo Link:** [https://ais-pre-zazmuesh2xc4x45rfh7yke-769542467683.asia-east1.run.app](https://ais-pre-zazmuesh2xc4x45rfh7yke-769542467683.asia-east1.run.app)
-
+- **Live Demo Link:** [https://ais-pre-zazmuesh2xc4x45rfh7yke-769542467683.asia-east1.run.app](https://kala-setu.ai.studio)
 ---
 
 ## 📖 Project Overview
